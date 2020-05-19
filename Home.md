@@ -1,4 +1,4 @@
-# ModbusTool installation procedure;
+# ModbusTool installation procedure
 
 1. Download the ModbusTool.msi installation file from [ModbusTool/releases](https://github.com/ClassicDIY/ModbusTool/releases).
 
